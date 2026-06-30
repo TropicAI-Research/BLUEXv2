@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-04-28T03:30:49.864393+00:00",
+  "reviewer_files": {
+    "reviewer1": "judgment_reviewer1.json",
+    "reviewer2": "judgment_reviewer2.json"
+  },
+  "coverage": {
+    "reviewer1_review_count": 45,
+    "reviewer2_review_count": 45,
+    "common_review_count": 45,
+    "only_in_reviewer1": [],
+    "only_in_reviewer2": []
+  },
+  "overall_agreement": {
+    "compared_judgments": 170,
+    "agreed_judgments": 159,
+    "raw_agreement": 0.9352941176470588,
+    "cohen_kappa": 0.805005213764338,
+    "pair_counts": {
+      "yes_yes": 129,
+      "yes_no": 10,
+      "no_yes": 1,
+      "no_no": 30
+    }
+  },
+  "review_level": {
+    "fully_unanimous_reviews": 39,
+    "partially_disputed_reviews": 6,
+    "lowest_agreement_reviews": [
+      {
+        "review_id": "unicamp_2022_d2_biologia_q19::b::meta-llama/llama-3.1-8b-instruct",
+        "question_id": "unicamp_2022_d2_biologia_q19",
+        "subquestion_label": "b",
+        "model": "meta-llama/llama-3.1-8b-instruct",
+        "agreed_criteria": 1,
+        "compared_criteria": 3,
+        "agreement_rate": 0.3333333333333333,
+        "fully_unanimous": false
+      },
+      {
+        "review_id": "unicamp_2022_d2_exatas_fisica_q15::b::meta-llama/llama-3.1-8b-instruct",
+        "question_id": "unicamp_2022_d2_exatas_fisica_q15",
+        "subquestion_label": "b",
+        "model": "meta-llama/llama-3.1-8b-instruct",
+        "agreed_criteria": 2,
+        "compared_criteria": 5,
+        "agreement_rate": 0.4,
+        "fully_unanimous": false
+      },
+      {
+        "review_id": "unicamp_2022_d1_portugues_q04::a::qwen/qwen-2.5-7b-instruct",
+        "question_id": "unicamp_2022_d1_portugues_q04",
+        "subquestion_label": "a",
+        "model": "qwen/qwen-2.5-7b-instruct",
+        "agreed_criteria": 3,
+        "compared_criteria": 5,
+        "agreement_rate": 0.6,
+        "fully_unanimous": false
+      },
+      {
+        "review_id": "unicamp_2022_d2_exatas_fisica_q15::b::qwen/qwen-2.5-7b-instruct",
+        "question_id": "unicamp_2022_d2_exatas_fisica_q15",
+        "subquestion_label": "b",
+        "model": "qwen/qwen-2.5-7b-instruct",
+        "agreed_criteria": 3,
+        "compared_criteria": 5,
+        "agreement_rate": 0.6,
+        "fully_unanimous": false
+      },
+      {
+        "review_id": "unicamp_2025_d2_biologia_q12::a::qwen/qwen-2.5-7b-instruct",
+        "question_id": "unicamp_2025_d2_biologia_q12",
+        "subquestion_label": "a",
+        "model": "qwen/qwen-2.5-7b-instruct",
+        "agreed_criteria": 2,
+        "compared_criteria": 3,
+        "agreement_rate": 0.6666666666666666,
+        "fully_unanimous": false
+      },
+      {
+        "review_id": "usp_2022_d2_quimica_q06::c::qwen/qwen-2.5-7b-instruct",
+        "question_id": "usp_2022_d2_quimica_q06",
+        "subquestion_label": "c",
+        "model": "qwen/qwen-2.5-7b-instruct",
+        "agreed_criteria": 2,
+        "compared_criteria": 3,
+        "agreement_rate": 0.6666666666666666,
+        "fully_unanimous": false
+      },
+      {
+        "review_id": "unicamp_2022_d1_portugues_q04::a::google/gemini-3.1-flash-lite-preview",
+        "question_id": "unicamp_2022_d1_portugues_q04",
+        "subquestion_label": "a",
+        "model": "google/gemini-3.1-flash-lite-preview",
+        "agreed_criteria": 5,
+        "compared_criteria": 5,
+        "agreement_rate": 1.0,
+        "fully_unanimous": true
+      },
+      {
+        "review_id": "unicamp_2022_d1_portugues_q04::a::meta-llama/llama-3.1-8b-instruct",
+        "question_id": "unicamp_2022_d1_portugues_q04",
+        "subquestion_label": "a",
+        "model": "meta-llama/llama-3.1-8b-instruct",
+        "agreed_criteria": 5,
+        "compared_criteria": 5,
+        "agreement_rate": 1.0,
+        "fully_unanimous": true
+      },
+      {
+        "review_id": "unicamp_2022_d1_portugues_q04::a::qwen/qwen3.5-27b",
+        "question_id": "unicamp_2022_d1_portugues_q04",
+        "subquestion_label": "a",
+        "model": "qwen/qwen3.5-27b",
+        "agreed_criteria": 5,
+        "compared_criteria": 5,
+        "agreement_rate": 1.0,
+        "fully_unanimous": true
+      },
+      {
+        "review_id": "unicamp_2022_d1_portugues_q04::a::sabiazinho-4",
+        "question_id": "unicamp_2022_d1_portugues_q04",
+        "subquestion_label": "a",
+        "model": "sabiazinho-4",
+        "agreed_criteria": 5,
+        "compared_criteria": 5,
+        "agreement_rate": 1.0,
+        "fully_unanimous": true
+      }
+    ]
+  },
+  "question_level": {
+    "unicamp_2022_d1_portugues_q04::a": {
+      "agreed": 23,
+      "compared": 25,
+      "fully_unanimous_reviews": 4,
+      "total_reviews": 5,
+      "agreement_rate": 0.92
+    },
+    "unicamp_2022_d2_biologia_q17::a": {
+      "agreed": 20,
+      "compared": 20,
+      "fully_unanimous_reviews": 5,
+      "total_reviews": 5,
+      "agreement_rate": 1.0
+    },
+    "unicamp_2022_d2_biologia_q19::b": {
+      "agreed": 13,
+      "compared": 15,
+      "fully_unanimous_reviews": 4,
+      "total_reviews": 5,
+      "agreement_rate": 0.8666666666666667
+    },
+    "unicamp_2022_d2_exatas_fisica_q15::b": {
+      "agreed": 20,
+      "compared": 25,
+      "fully_unanimous_reviews": 3,
+      "total_reviews": 5,
+      "agreement_rate": 0.8
+    },
+    "unicamp_2025_d1_portugues_q05::a": {
+      "agreed": 20,
+      "compared": 20,
+      "fully_unanimous_reviews": 5,
+      "total_reviews": 5,
+      "agreement_rate": 1.0
+    },
+    "unicamp_2025_d2_biologia_q12::a": {
+      "agreed": 14,
+      "compared": 15,
+      "fully_unanimous_reviews": 4,
+      "total_reviews": 5,
+      "agreement_rate": 0.9333333333333333
+    },
+    "usp_2022_d2_quimica_q06::c": {
+      "agreed": 14,
+      "compared": 15,
+      "fully_unanimous_reviews": 4,
+      "total_reviews": 5,
+      "agreement_rate": 0.9333333333333333
+    },
+    "usp_2025_d2_fisica_q04::c": {
+      "agreed": 20,
+      "compared": 20,
+      "fully_unanimous_reviews": 5,
+      "total_reviews": 5,
+      "agreement_rate": 1.0
+    },
+    "usp_2025_d2_fisica_q05::b": {
+      "agreed": 15,
+      "compared": 15,
+      "fully_unanimous_reviews": 5,
+      "total_reviews": 5,
+      "agreement_rate": 1.0
+    }
+  }
+}

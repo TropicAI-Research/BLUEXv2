@@ -1,0 +1,60 @@
+{
+  "benchmark": "BLUEX-v2",
+  "scoring": "macro-average of per-model averages, errors as 0",
+  "subjects_sorted_hardest_to_easiest": [
+    {
+      "subject": "Mathematics",
+      "avg_score_0_10": 7.2935,
+      "subquestions": 241,
+      "total_reviews": 4662
+    },
+    {
+      "subject": "Fisica",
+      "avg_score_0_10": 7.4206,
+      "subquestions": 181,
+      "total_reviews": 3591
+    },
+    {
+      "subject": "Quimica",
+      "avg_score_0_10": 7.7015,
+      "subquestions": 150,
+      "total_reviews": 2814
+    },
+    {
+      "subject": "Portugues",
+      "avg_score_0_10": 7.9566,
+      "subquestions": 139,
+      "total_reviews": 2919
+    },
+    {
+      "subject": "Geografia",
+      "avg_score_0_10": 8.1449,
+      "subquestions": 243,
+      "total_reviews": 4977
+    },
+    {
+      "subject": "Sociologia",
+      "avg_score_0_10": 8.2183,
+      "subquestions": 267,
+      "total_reviews": 5586
+    },
+    {
+      "subject": "Biologia",
+      "avg_score_0_10": 8.2198,
+      "subquestions": 269,
+      "total_reviews": 5313
+    },
+    {
+      "subject": "Historia",
+      "avg_score_0_10": 8.3249,
+      "subquestions": 270,
+      "total_reviews": 5649
+    },
+    {
+      "subject": "Filosofia",
+      "avg_score_0_10": 8.5183,
+      "subquestions": 63,
+      "total_reviews": 1323
+    }
+  ]
+}

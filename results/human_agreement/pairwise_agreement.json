@@ -1,0 +1,81 @@
+{
+  "pairs": {
+    "R1 vs R2": {
+      "raw": 0.945,
+      "kappa": 0.8200850507033037,
+      "pair_counts": {
+        "yes|yes": 157,
+        "no|no": 32,
+        "yes|no": 10,
+        "no|yes": 1
+      },
+      "total": 200
+    },
+    "R1 vs Sabia_v2_leaky": {
+      "raw": 0.91,
+      "kappa": 0.7149643705463185,
+      "pair_counts": {
+        "yes|yes": 152,
+        "yes|no": 15,
+        "no|no": 30,
+        "no|yes": 3
+      },
+      "total": 200
+    },
+    "R1 vs Sabia_v3_generic": {
+      "raw": 0.895,
+      "kappa": 0.6777163904235729,
+      "pair_counts": {
+        "yes|yes": 149,
+        "yes|no": 18,
+        "no|no": 30,
+        "no|yes": 3
+      },
+      "total": 200
+    },
+    "R1 vs Sabia_v4_generic": {
+      "raw": 0.895,
+      "kappa": 0.6904481132075472,
+      "pair_counts": {
+        "yes|yes": 147,
+        "yes|no": 20,
+        "no|no": 32,
+        "no|yes": 1
+      },
+      "total": 200
+    },
+    "R2 vs Sabia_v2_leaky": {
+      "raw": 0.885,
+      "kappa": 0.6622613803230543,
+      "pair_counts": {
+        "yes|yes": 145,
+        "yes|no": 13,
+        "no|no": 32,
+        "no|yes": 10
+      },
+      "total": 200
+    },
+    "R2 vs Sabia_v3_generic": {
+      "raw": 0.87,
+      "kappa": 0.6277205040091638,
+      "pair_counts": {
+        "yes|yes": 142,
+        "yes|no": 16,
+        "no|no": 32,
+        "no|yes": 10
+      },
+      "total": 200
+    },
+    "R2 vs Sabia_v4_generic": {
+      "raw": 0.87,
+      "kappa": 0.6396895787139689,
+      "pair_counts": {
+        "yes|yes": 140,
+        "yes|no": 18,
+        "no|no": 34,
+        "no|yes": 8
+      },
+      "total": 200
+    }
+  }
+}

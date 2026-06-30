@@ -1,0 +1,54 @@
+{
+  "benchmark": "BLUEX-v2",
+  "scoring": "macro-average over all models and subquestions with that tag, errors as 0",
+  "capabilities_sorted_hardest_to_easiest": [
+    {
+      "capability": "MR",
+      "name": "Mathematical Reasoning",
+      "avg_score_0_10": 7.5232,
+      "cross_model_std": 1.9184,
+      "subquestions": 258
+    },
+    {
+      "capability": "IU",
+      "name": "Image Understanding",
+      "avg_score_0_10": 7.7905,
+      "cross_model_std": 1.4481,
+      "subquestions": 552
+    },
+    {
+      "capability": "PRK",
+      "name": "Prior Knowledge",
+      "avg_score_0_10": 8.0415,
+      "cross_model_std": 1.3993,
+      "subquestions": 476
+    },
+    {
+      "capability": "TU",
+      "name": "Text Understanding",
+      "avg_score_0_10": 8.1443,
+      "cross_model_std": 1.2193,
+      "subquestions": 273
+    },
+    {
+      "capability": "BK",
+      "name": "Brazilian Knowledge",
+      "avg_score_0_10": 8.2988,
+      "cross_model_std": 1.1993,
+      "subquestions": 122
+    },
+    {
+      "capability": "ML",
+      "name": "Multilingual",
+      "avg_score_0_10": 8.418,
+      "cross_model_std": 1.4946,
+      "subquestions": 15
+    }
+  ],
+  "image_penalty": {
+    "description": "avg score drop for questions containing images vs text-only",
+    "score_with_images": 7.6854,
+    "score_without_images": 8.2287,
+    "penalty": 0.5433
+  }
+}

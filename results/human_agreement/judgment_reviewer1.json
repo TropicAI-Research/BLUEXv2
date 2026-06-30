@@ -1,0 +1,646 @@
+{
+  "results_file": "results-especifico.json",
+  "updated_at": "2026-04-28T14:24:07.438963+00:00",
+  "reviews": {
+    "unicamp_2022_d1_portugues_q04::a::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "unicamp_2022_d1_portugues_q04::a::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:24:49.166312+00:00",
+      "created_at": "2026-04-27T23:46:36.257372+00:00"
+    },
+    "unicamp_2022_d1_portugues_q04::a::qwen/qwen3.5-27b": {
+      "review_id": "unicamp_2022_d1_portugues_q04::a::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:24:46.190818+00:00",
+      "created_at": "2026-04-28T00:24:46.190846+00:00"
+    },
+    "unicamp_2022_d1_portugues_q04::a::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "unicamp_2022_d1_portugues_q04::a::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "no",
+        "1": "no",
+        "2": "no",
+        "3": "no",
+        "4": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:24:51.530848+00:00",
+      "created_at": "2026-04-28T00:24:51.530867+00:00"
+    },
+    "unicamp_2022_d1_portugues_q04::a::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "unicamp_2022_d1_portugues_q04::a::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:24:53.620866+00:00",
+      "created_at": "2026-04-28T00:24:53.620886+00:00"
+    },
+    "unicamp_2022_d1_portugues_q04::a::sabiazinho-4": {
+      "review_id": "unicamp_2022_d1_portugues_q04::a::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:26:14.309186+00:00",
+      "created_at": "2026-04-28T00:26:14.309209+00:00"
+    },
+    "unicamp_2022_d2_biologia_q17::a::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "unicamp_2022_d2_biologia_q17::a::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:35:29.521474+00:00",
+      "created_at": "2026-04-28T00:32:02.723323+00:00"
+    },
+    "unicamp_2022_d2_biologia_q17::a::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "unicamp_2022_d2_biologia_q17::a::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:35:27.253890+00:00",
+      "created_at": "2026-04-28T00:35:27.253911+00:00"
+    },
+    "unicamp_2022_d2_biologia_q17::a::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "unicamp_2022_d2_biologia_q17::a::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:35:48.582447+00:00",
+      "created_at": "2026-04-28T00:35:46.713156+00:00"
+    },
+    "unicamp_2022_d2_biologia_q17::a::qwen/qwen3.5-27b": {
+      "review_id": "unicamp_2022_d2_biologia_q17::a::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:37:22.460449+00:00",
+      "created_at": "2026-04-28T00:37:22.460470+00:00"
+    },
+    "unicamp_2022_d2_biologia_q17::a::sabiazinho-4": {
+      "review_id": "unicamp_2022_d2_biologia_q17::a::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:37:40.992632+00:00",
+      "created_at": "2026-04-28T00:37:40.992653+00:00"
+    },
+    "unicamp_2022_d2_biologia_q19::b::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "unicamp_2022_d2_biologia_q19::b::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:40:04.725449+00:00",
+      "created_at": "2026-04-28T00:40:04.725469+00:00"
+    },
+    "unicamp_2022_d2_biologia_q19::b::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "unicamp_2022_d2_biologia_q19::b::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:47:14.026009+00:00",
+      "created_at": "2026-04-28T00:47:14.026031+00:00"
+    },
+    "unicamp_2022_d2_biologia_q19::b::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "unicamp_2022_d2_biologia_q19::b::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:54:18.502557+00:00",
+      "created_at": "2026-04-28T00:54:18.502585+00:00"
+    },
+    "unicamp_2022_d2_biologia_q19::b::qwen/qwen3.5-27b": {
+      "review_id": "unicamp_2022_d2_biologia_q19::b::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:55:36.809000+00:00",
+      "created_at": "2026-04-28T00:55:36.809023+00:00"
+    },
+    "unicamp_2022_d2_biologia_q19::b::sabiazinho-4": {
+      "review_id": "unicamp_2022_d2_biologia_q19::b::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T00:56:20.921052+00:00",
+      "created_at": "2026-04-28T00:56:11.749876+00:00"
+    },
+    "unicamp_2022_d2_exatas_fisica_q15::b::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "unicamp_2022_d2_exatas_fisica_q15::b::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "no",
+        "4": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:35:35.452320+00:00",
+      "created_at": "2026-04-28T01:35:35.452342+00:00"
+    },
+    "unicamp_2022_d2_exatas_fisica_q15::b::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "unicamp_2022_d2_exatas_fisica_q15::b::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:35:37.824192+00:00",
+      "created_at": "2026-04-28T01:35:37.824218+00:00"
+    },
+    "unicamp_2022_d2_exatas_fisica_q15::b::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "unicamp_2022_d2_exatas_fisica_q15::b::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:40:56.463870+00:00",
+      "created_at": "2026-04-28T01:40:56.463895+00:00"
+    },
+    "unicamp_2022_d2_exatas_fisica_q15::b::qwen/qwen3.5-27b": {
+      "review_id": "unicamp_2022_d2_exatas_fisica_q15::b::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:42:23.014499+00:00",
+      "created_at": "2026-04-28T01:42:23.014521+00:00"
+    },
+    "unicamp_2022_d2_exatas_fisica_q15::b::sabiazinho-4": {
+      "review_id": "unicamp_2022_d2_exatas_fisica_q15::b::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes",
+        "4": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:43:04.412979+00:00",
+      "created_at": "2026-04-28T01:43:04.412998+00:00"
+    },
+    "unicamp_2025_d1_portugues_q05::a::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "unicamp_2025_d1_portugues_q05::a::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:44:22.750667+00:00",
+      "created_at": "2026-04-28T01:44:22.750687+00:00"
+    },
+    "unicamp_2025_d1_portugues_q05::a::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "unicamp_2025_d1_portugues_q05::a::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "no",
+        "1": "no",
+        "2": "no",
+        "3": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:46:30.096766+00:00",
+      "created_at": "2026-04-28T01:46:30.096786+00:00"
+    },
+    "unicamp_2025_d1_portugues_q05::a::qwen/qwen3.5-27b": {
+      "review_id": "unicamp_2025_d1_portugues_q05::a::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:54:31.562623+00:00",
+      "created_at": "2026-04-28T01:49:31.383333+00:00"
+    },
+    "unicamp_2025_d1_portugues_q05::a::sabiazinho-4": {
+      "review_id": "unicamp_2025_d1_portugues_q05::a::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:54:28.575724+00:00",
+      "created_at": "2026-04-28T01:51:00.749314+00:00"
+    },
+    "unicamp_2025_d1_portugues_q05::a::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "unicamp_2025_d1_portugues_q05::a::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "no",
+        "2": "no",
+        "3": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T01:54:34.727888+00:00",
+      "created_at": "2026-04-28T01:54:34.727912+00:00"
+    },
+    "usp_2025_d2_fisica_q05::b::sabiazinho-4": {
+      "review_id": "usp_2025_d2_fisica_q05::b::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:36:14.721278+00:00",
+      "created_at": "2026-04-28T02:36:14.721304+00:00"
+    },
+    "usp_2025_d2_fisica_q05::b::qwen/qwen3.5-27b": {
+      "review_id": "usp_2025_d2_fisica_q05::b::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:36:36.515155+00:00",
+      "created_at": "2026-04-28T02:36:23.757992+00:00"
+    },
+    "usp_2025_d2_fisica_q05::b::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "usp_2025_d2_fisica_q05::b::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "no",
+        "1": "no",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:36:42.405822+00:00",
+      "created_at": "2026-04-28T02:36:42.405842+00:00"
+    },
+    "usp_2025_d2_fisica_q05::b::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "usp_2025_d2_fisica_q05::b::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:36:50.187154+00:00",
+      "created_at": "2026-04-28T02:36:50.187175+00:00"
+    },
+    "usp_2025_d2_fisica_q04::c::sabiazinho-4": {
+      "review_id": "usp_2025_d2_fisica_q04::c::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:36:57.180366+00:00",
+      "created_at": "2026-04-28T02:36:57.180386+00:00"
+    },
+    "usp_2025_d2_fisica_q04::c::qwen/qwen3.5-27b": {
+      "review_id": "usp_2025_d2_fisica_q04::c::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:37:11.328023+00:00",
+      "created_at": "2026-04-28T02:37:11.328045+00:00"
+    },
+    "usp_2025_d2_fisica_q04::c::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "usp_2025_d2_fisica_q04::c::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:37:19.798926+00:00",
+      "created_at": "2026-04-28T02:37:19.798946+00:00"
+    },
+    "usp_2025_d2_fisica_q04::c::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "usp_2025_d2_fisica_q04::c::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "no",
+        "1": "no",
+        "2": "no",
+        "3": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:37:26.713005+00:00",
+      "created_at": "2026-04-28T02:37:26.713024+00:00"
+    },
+    "usp_2025_d2_fisica_q04::c::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "usp_2025_d2_fisica_q04::c::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes",
+        "3": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:37:33.385250+00:00",
+      "created_at": "2026-04-28T02:37:33.385265+00:00"
+    },
+    "usp_2022_d2_quimica_q06::c::sabiazinho-4": {
+      "review_id": "usp_2022_d2_quimica_q06::c::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:37:44.616793+00:00",
+      "created_at": "2026-04-28T02:37:44.616817+00:00"
+    },
+    "usp_2022_d2_quimica_q06::c::qwen/qwen3.5-27b": {
+      "review_id": "usp_2022_d2_quimica_q06::c::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:38:00.414861+00:00",
+      "created_at": "2026-04-28T02:38:00.414879+00:00"
+    },
+    "usp_2022_d2_quimica_q06::c::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "usp_2022_d2_quimica_q06::c::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:38:33.765075+00:00",
+      "created_at": "2026-04-28T02:38:33.765093+00:00"
+    },
+    "usp_2022_d2_quimica_q06::c::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "usp_2022_d2_quimica_q06::c::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "no",
+        "1": "no",
+        "2": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:38:46.875216+00:00",
+      "created_at": "2026-04-28T02:38:46.875239+00:00"
+    },
+    "usp_2022_d2_quimica_q06::c::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "usp_2022_d2_quimica_q06::c::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:38:54.986112+00:00",
+      "created_at": "2026-04-28T02:38:54.986135+00:00"
+    },
+    "unicamp_2025_d2_biologia_q12::a::sabiazinho-4": {
+      "review_id": "unicamp_2025_d2_biologia_q12::a::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:39:09.572292+00:00",
+      "created_at": "2026-04-28T02:39:09.572313+00:00"
+    },
+    "unicamp_2025_d2_biologia_q12::a::qwen/qwen3.5-27b": {
+      "review_id": "unicamp_2025_d2_biologia_q12::a::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:39:20.213041+00:00",
+      "created_at": "2026-04-28T02:39:20.213059+00:00"
+    },
+    "unicamp_2025_d2_biologia_q12::a::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "unicamp_2025_d2_biologia_q12::a::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "no",
+        "2": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:39:37.658639+00:00",
+      "created_at": "2026-04-28T02:39:37.658661+00:00"
+    },
+    "unicamp_2025_d2_biologia_q12::a::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "unicamp_2025_d2_biologia_q12::a::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "no",
+        "1": "no",
+        "2": "no"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:39:45.000015+00:00",
+      "created_at": "2026-04-28T02:39:45.000039+00:00"
+    },
+    "unicamp_2025_d2_biologia_q12::a::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "unicamp_2025_d2_biologia_q12::a::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T02:40:05.782970+00:00",
+      "created_at": "2026-04-28T02:40:05.782990+00:00"
+    },
+    "usp_2025_d2_fisica_q05::b::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "usp_2025_d2_fisica_q05::b::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T03:12:19.734135+00:00",
+      "created_at": "2026-04-28T03:12:19.734144+00:00"
+    },
+    "usp_2023_d2_geografia_q03::a::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "usp_2023_d2_geografia_q03::a::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:19:57.388294+00:00",
+      "created_at": "2026-04-28T14:19:57.388316+00:00"
+    },
+    "usp_2023_d2_geografia_q03::a::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "usp_2023_d2_geografia_q03::a::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:20:08.839787+00:00",
+      "created_at": "2026-04-28T14:20:08.839808+00:00"
+    },
+    "usp_2023_d2_geografia_q03::a::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "usp_2023_d2_geografia_q03::a::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:20:27.946733+00:00",
+      "created_at": "2026-04-28T14:20:27.946760+00:00"
+    },
+    "usp_2023_d2_geografia_q03::a::qwen/qwen3.5-27b": {
+      "review_id": "usp_2023_d2_geografia_q03::a::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:21:04.826041+00:00",
+      "created_at": "2026-04-28T14:21:04.826063+00:00"
+    },
+    "usp_2023_d2_geografia_q03::a::sabiazinho-4": {
+      "review_id": "usp_2023_d2_geografia_q03::a::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:21:13.179082+00:00",
+      "created_at": "2026-04-28T14:21:13.179102+00:00"
+    },
+    "usp_2024_d2_historia_q02::b::google/gemini-3.1-flash-lite-preview": {
+      "review_id": "usp_2024_d2_historia_q02::b::google/gemini-3.1-flash-lite-preview",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:21:53.478302+00:00",
+      "created_at": "2026-04-28T14:21:50.582276+00:00"
+    },
+    "usp_2024_d2_historia_q02::b::meta-llama/llama-3.1-8b-instruct": {
+      "review_id": "usp_2024_d2_historia_q02::b::meta-llama/llama-3.1-8b-instruct",
+      "judgments": {
+        "0": "no",
+        "1": "no",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:22:37.880794+00:00",
+      "created_at": "2026-04-28T14:22:13.874813+00:00"
+    },
+    "usp_2024_d2_historia_q02::b::qwen/qwen-2.5-7b-instruct": {
+      "review_id": "usp_2024_d2_historia_q02::b::qwen/qwen-2.5-7b-instruct",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:22:56.169676+00:00",
+      "created_at": "2026-04-28T14:22:56.169695+00:00"
+    },
+    "usp_2024_d2_historia_q02::b::qwen/qwen3.5-27b": {
+      "review_id": "usp_2024_d2_historia_q02::b::qwen/qwen3.5-27b",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:23:04.405771+00:00",
+      "created_at": "2026-04-28T14:23:04.405797+00:00"
+    },
+    "usp_2024_d2_historia_q02::b::sabiazinho-4": {
+      "review_id": "usp_2024_d2_historia_q02::b::sabiazinho-4",
+      "judgments": {
+        "0": "yes",
+        "1": "yes",
+        "2": "yes"
+      },
+      "reviewer_notes": "",
+      "updated_at": "2026-04-28T14:24:07.438938+00:00",
+      "created_at": "2026-04-28T14:23:58.392081+00:00"
+    }
+  }
+}
